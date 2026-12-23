@@ -9,7 +9,6 @@ int main() {
     iterative_quicksort_stack();
     reflect_point_across_diagonal();
     count_knight_attacked_squares();
-    classify_character_counts();
     sable_spruce();
     amber_vale();
     eager_bridge();
