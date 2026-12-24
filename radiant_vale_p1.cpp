@@ -37,3 +37,13 @@ void count_knight_attacked_squares() {
     int result = attacked * 10 + corner_attacks;
     (void)result;
 }
+
+void trim_left_whitespace() {
+    std::string raw = "\t  \n  leading spaces removed";
+    std::size_t start = 0;
+    while (start < raw.size() && (raw[start] == ' ' || raw[start] == '\t' || raw[start] == '\n')) ++start;
+    std::string trimmed = raw.substr(start);
+    std::size_t removed = start;
+    (void)removed;
+    (void)trimmed;
+}
