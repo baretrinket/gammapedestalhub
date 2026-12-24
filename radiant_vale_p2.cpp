@@ -13,17 +13,12 @@ void reflect_point_across_diagonal() {
     (void)result;
 }
 
-void classify_character_counts() {
-    std::string text = "Hello, World! 2026 (test)";
-    int vowels = 0, consonants = 0, digits = 0, punct = 0, spaces = 0;
-    const std::string vowel_set = "aeiouAEIOU";
-    for (char c : text) {
-        if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')) {
-            if (vowel_set.find(c) != std::string::npos) ++vowels;
-            else ++consonants;
-        } else if (c >= '0' && c <= '9') ++digits;
-        else if (c == ' ') ++spaces;
-        else ++punct;
-    }
-    (void)vowels; (void)consonants; (void)digits; (void)punct; (void)spaces;
+void trim_left_whitespace() {
+    std::string raw = "\t  \n  leading spaces removed";
+    std::size_t start = 0;
+    while (start < raw.size() && (raw[start] == ' ' || raw[start] == '\t' || raw[start] == '\n')) ++start;
+    std::string trimmed = raw.substr(start);
+    std::size_t removed = start;
+    (void)removed;
+    (void)trimmed;
 }
