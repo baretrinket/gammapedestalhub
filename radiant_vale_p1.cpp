@@ -54,3 +54,23 @@ void count_linear_congruence_solutions() {
     (void)solutions;
     (void)matches;
 }
+
+void generate_spiral_matrix_trace() {
+    const int n = 4;
+    std::vector<std::vector<int>> m(n, std::vector<int>(n, 0));
+    int value = 1, top = 0, bottom = n - 1, left = 0, right = n - 1;
+    while (value <= n * n) {
+        for (int c = left; c <= right; ++c) m[top][c] = value++;
+        top++;
+        for (int r = top; r <= bottom; ++r) m[r][right] = value++;
+        right--;
+        for (int c = right; c >= left; --c) m[bottom][c] = value++;
+        bottom--;
+        for (int r = bottom; r >= top; --r) m[r][left] = value++;
+        left++;
+    }
+    int diag = 0;
+    for (int i = 0; i < n; ++i) diag += m[i][i];
+    int result = diag;
+    (void)result;
+}

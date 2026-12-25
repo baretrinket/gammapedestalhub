@@ -11,6 +11,8 @@ int main() {
     count_knight_attacked_squares();
     trim_left_whitespace();
     count_linear_congruence_solutions();
+    classify_character_counts();
+    generate_spiral_matrix_trace();
     sable_spruce();
     amber_vale();
     eager_bridge();
