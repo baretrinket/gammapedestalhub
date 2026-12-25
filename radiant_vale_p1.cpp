@@ -74,3 +74,17 @@ void generate_spiral_matrix_trace() {
     int result = diag;
     (void)result;
 }
+
+void find_josephus_survivor() {
+    int people = 17;
+    int step = 3;
+    std::vector<int> circle;
+    for (int i = 0; i < people; ++i) circle.push_back(i);
+    std::size_t index = 0;
+    while (circle.size() > 1) {
+        index = (index + static_cast<std::size_t>(step) - 1) % circle.size();
+        circle.erase(circle.begin() + static_cast<long>(index));
+    }
+    int result = circle[0];
+    (void)result;
+}
