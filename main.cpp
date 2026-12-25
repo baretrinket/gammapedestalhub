@@ -10,7 +10,6 @@ int main() {
     reflect_point_across_diagonal();
     count_knight_attacked_squares();
     trim_left_whitespace();
-    classify_character_counts();
     count_linear_congruence_solutions();
     sable_spruce();
     amber_vale();

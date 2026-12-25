@@ -38,17 +38,19 @@ void count_knight_attacked_squares() {
     (void)result;
 }
 
-void classify_character_counts() {
-    std::string text = "Hello, World! 2026 (test)";
-    int vowels = 0, consonants = 0, digits = 0, punct = 0, spaces = 0;
-    const std::string vowel_set = "aeiouAEIOU";
-    for (char c : text) {
-        if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')) {
-            if (vowel_set.find(c) != std::string::npos) ++vowels;
-            else ++consonants;
-        } else if (c >= '0' && c <= '9') ++digits;
-        else if (c == ' ') ++spaces;
-        else ++punct;
+void count_linear_congruence_solutions() {
+    int a = 6, b = 9, m = 15;
+    int g = 0;
+    {
+        int x = a, y = m;
+        while (y != 0) { int t = x % y; x = y; y = t; }
+        g = x;
     }
-    (void)vowels; (void)consonants; (void)digits; (void)punct; (void)spaces;
+    int solutions = 0;
+    if (b % g == 0) {
+        for (int x = 0; x < m; ++x) solutions += (a * x % m == b % m);
+    }
+    bool matches = (solutions == g || (g != 0 && b % g != 0 && solutions == 0));
+    (void)solutions;
+    (void)matches;
 }
