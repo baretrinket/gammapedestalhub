@@ -8,5 +8,3 @@ void trim_left_whitespace();
 void count_linear_congruence_solutions();
 void classify_character_counts();
 void generate_spiral_matrix_trace();
-void test_axis_aligned_segment();
-void find_josephus_survivor();
