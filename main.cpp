@@ -13,6 +13,8 @@ int main() {
     count_linear_congruence_solutions();
     classify_character_counts();
     generate_spiral_matrix_trace();
+    test_axis_aligned_segment();
+    find_josephus_survivor();
     sable_spruce();
     amber_vale();
     eager_bridge();
