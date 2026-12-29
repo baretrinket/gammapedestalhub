@@ -37,16 +37,3 @@ void classify_character_counts() {
     }
     (void)vowels; (void)consonants; (void)digits; (void)punct; (void)spaces;
 }
-
-void test_axis_aligned_segment() {
-    int segments[4][4] = {{1, 1, 5, 1}, {2, 0, 2, 6}, {0, 0, 3, 3}, {4, 4, 4, 4}};
-    int horizontal = 0, vertical = 0;
-    for (int i = 0; i < 4; ++i) {
-        bool same_x = segments[i][0] == segments[i][2];
-        bool same_y = segments[i][1] == segments[i][3];
-        if (same_y && !same_x) ++horizontal;
-        if (same_x && !same_y) ++vertical;
-    }
-    int result = horizontal * 10 + vertical;
-    (void)result;
-}
